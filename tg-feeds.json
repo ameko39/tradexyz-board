@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:13:26.039Z",
+  "updatedAt": "2026-12-06T00:04:54.932Z",
   "source": "telegram-public-html",
   "retentionDays": 15,
   "channels": {
@@ -90,6 +90,17 @@
     "jin10": {
       "channel": "jin10light",
       "items": [
+        {
+          "id": "247739",
+          "url": "https://t.me/jin10light/247739",
+          "title": "伊朗革命卫队：今天下午，五艘违规油轮在霍尔木兹海峡东部非正规航道进行船对船转运时发生爆炸。",
+          "body": "⚡️ 免费助力 ⚡️ | 注册币安 | USDT消费(支付宝/微信) | Claude/GPT/Grok/GLM 全球顶级AI中转站",
+          "tags": [],
+          "ts": 1796496195000,
+          "time": "02:43:15",
+          "receivedAt": 1796515484148,
+          "receivedTime": true
+        },
         {
           "id": "247738",
           "url": "https://t.me/jin10light/247738",
@@ -13295,17 +13306,6 @@
           "time": "11:30:32",
           "receivedAt": 1796235532942,
           "receivedTime": true
-        },
-        {
-          "id": "246539",
-          "url": "https://t.me/jin10light/246539",
-          "title": "黄仁勋近12小时闭门听证没过关：反复说「不记得」，亲口供出万斯致电促复职",
-          "body": "",
-          "tags": [],
-          "ts": 1796182172000,
-          "time": "11:29:32",
-          "receivedAt": 1796235533187,
-          "receivedTime": true
         }
       ],
       "archiveComplete": false
@@ -14062,7 +14062,7 @@
           "receivedTime": true
         }
       ],
-      "archiveComplete": false
+      "archiveComplete": true
     }
   }
 }
