@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:48:01.002Z",
+  "updatedAt": "2026-12-19T20:35:04.589Z",
   "source": "telegram-public-html",
   "retentionDays": 15,
   "channels": {
@@ -90,6 +90,17 @@
     "jin10": {
       "channel": "jin10light",
       "items": [
+        {
+          "id": "251615",
+          "url": "https://t.me/jin10light/251615",
+          "title": "胡塞武装军事发言人：吉达港以及沙特在红海沿岸的所有港口都将成为我军的打击目标，以此回击沙特敌军对拉斯伊萨港的袭击。",
+          "body": "我们警告这些港口的工作人员以及附近人员立即撤离并远离该区域，并呼吁所有航运公司立即将其船只从这些港口撤离。",
+          "tags": [],
+          "ts": 1797706433000,
+          "time": "02:53:53",
+          "receivedAt": 1797712485421,
+          "receivedTime": true
+        },
         {
           "id": "251614",
           "url": "https://t.me/jin10light/251614",
@@ -13297,17 +13308,6 @@
           "time": "18:55:51",
           "receivedAt": 1797390392118,
           "receivedTime": true
-        },
-        {
-          "id": "250415",
-          "url": "https://t.me/jin10light/250415",
-          "title": "Ledger发布技术报告详解OS随机数偏差导致签名可被破解问题",
-          "body": "",
-          "tags": [],
-          "ts": 1797331911000,
-          "time": "18:51:51",
-          "receivedAt": 1797390392118,
-          "receivedTime": true
         }
       ],
       "archiveComplete": false
@@ -14130,7 +14130,7 @@
           "receivedTime": true
         }
       ],
-      "archiveComplete": false
+      "archiveComplete": true
     }
   }
 }
