@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:20:10.601Z",
+  "updatedAt": "2026-12-26T23:46:00.051Z",
   "source": "telegram-public-html",
   "retentionDays": 15,
   "channels": {
@@ -90,6 +90,17 @@
     "jin10": {
       "channel": "jin10light",
       "items": [
+        {
+          "id": "253089",
+          "url": "https://t.me/jin10light/253089",
+          "title": "智利法院延长洛斯布隆塞斯铜矿停产期限至1月15日",
+          "body": "12月27日讯，智利环境法院下令，将英美资源集团（Anglo American）旗下洛斯布隆塞斯（Los Bronces）铜矿的停产期限延长至1月15日。",
+          "tags": [],
+          "ts": 1798322275000,
+          "time": "05:57:55",
+          "receivedAt": 1798328749227,
+          "receivedTime": true
+        },
         {
           "id": "253088",
           "url": "https://t.me/jin10light/253088",
@@ -13294,17 +13305,6 @@
           "tags": [],
           "ts": 1797853133000,
           "time": "19:38:53",
-          "receivedAt": 1797867994105,
-          "receivedTime": true
-        },
-        {
-          "id": "251887",
-          "url": "https://t.me/jin10light/251887",
-          "title": "TON生态项目sTONks披露安全事件：旧版Virtual LP v1代币合约遭利用，金库资金被抽干",
-          "body": "",
-          "tags": [],
-          "ts": 1797852953000,
-          "time": "19:35:53",
           "receivedAt": 1797867994105,
           "receivedTime": true
         }
